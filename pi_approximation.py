@@ -1,5 +1,5 @@
 """
-alcul de π par méthode Monte-Carlo avec architecture client/serveur MPI
+Calcul de π par méthode Monte-Carlo avec architecture client/serveur MPI
 Projet 2 - Méthode stochastique
 """
 
@@ -182,8 +182,8 @@ def main():
     if size < 2:
         if rank == 0:
             print("❌ ERREUR: Ce programme nécessite au moins 2 processus MPI.")
-            print("   Usage: mpirun -np N python3 pi.py  (avec N ≥ 2)")
-            print("   Exemple: mpirun -np 5 python3 pi.py  (1 serveur + 4 clients)")
+            print("   Usage: mpirun -np N python3 pi_approximation.py  (avec N ≥ 2)")
+            print("   Exemple: mpirun -np 5 python3 pi_approximation.py  (1 serveur + 4 clients)")
         exit(1)
     
     # Initialisation du générateur aléatoire avec une graine différente par processus

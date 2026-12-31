@@ -9,13 +9,13 @@
 
 /*
  * COMPILATION :
- *   gcc -O3 -mavx512f matrix_mult_avx512.c -o matrix_mult_avx512
+ *   gcc -O3 -mavx512f matrice_mult_avx512.c -o matrice_mult_avx512
  * 
  * EXÉCUTION AVEC INTEL SDE (si pas d'AVX-512 natif) :
- *   ./sde64 -icl -- ./matrix_mult_avx512
+ *   ./sde64 -icl -- ./matrice_mult_avx512
  * 
  * EXÉCUTION NORMALE :
- *   ./matrix_mult_avx512
+ *   ./matrice_mult_avx512
  */
 
 
